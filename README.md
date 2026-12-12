@@ -12,11 +12,17 @@
 
 ## Open Source Contributions
 
+- [apache/kafka](https://github.com/apache/kafka)
+  - [#24619](https://github.com/apache/kafka/pull/24619) [KAFKA-21795](https://issues.apache.org/jira/browse/KAFKA-21795): Close opened segments when opening a later segment fails (Streams)
 - [spring-projects/spring-kafka](https://github.com/spring-projects/spring-kafka)
-  - [#5052](https://github.com/spring-projects/spring-kafka/pull/5052) Use implicit ack mode for IMPLICIT share listeners
+  - [#5063](https://github.com/spring-projects/spring-kafka/pull/5063) Fix ConsumerAwareRebalanceListener offset example that skipped a record
+  - [#5052](https://github.com/spring-projects/spring-kafka/pull/5052) Fix IMPLICIT share listener failing when factory sets explicit ack mode
+  - [#5026](https://github.com/spring-projects/spring-kafka/pull/5026) Fix BatchListenerFailedException index after records are filtered
+- [spring-projects/spring-data-redis](https://github.com/spring-projects/spring-data-redis)
+  - [#3531](https://github.com/spring-projects/spring-data-redis/pull/3531) Document asynchronous cache writes in reference docs
 - [lablup/mlxcel](https://github.com/lablup/mlxcel)
-  - [#3803](https://github.com/lablup/mlxcel/pull/3803) Reject trailing A/B options without values
-  - [#3802](https://github.com/lablup/mlxcel/pull/3802) Count calendar days between reference runs
+  - [#3803](https://github.com/lablup/mlxcel/pull/3803) Fix A/B script hanging on options without values
+  - [#3802](https://github.com/lablup/mlxcel/pull/3802) Fix date gap across month ends in benchmark comparison
 
 ## Framework & Library Implementation Practice
 
