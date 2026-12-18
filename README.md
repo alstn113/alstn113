@@ -13,17 +13,17 @@
 ## Open Source Contributions
 
 - [apache/kafka][kafka]
-  - [#24619][kafka-24619] [KAFKA-21795][jira-21795]: Close opened segments when opening a later segment fails (Streams)
-  - [#24617][kafka-24617] [KAFKA-21793][jira-21793]: Resume a drained partition that blocks its task above input.buffer.max.bytes (Streams)
+  - [#24679][kafka-24679], [#24707][kafka-24707] Flush older segments before the newest segment's offset can reach disk (Streams)
+  - [#24633][kafka-24633] Reset the poll timer when reusing a completed AsyncPollEvent (Consumer)
+  - [#24632][kafka-24632] Fix listTransactions failing for a broker missing from the cached metadata (Admin)
+  - [#24619][kafka-24619] Close opened segments when opening a later segment fails (Streams)
+  - [#24617][kafka-24617] Resume a drained partition that blocks its task above input.buffer.max.bytes (Streams)
 - [spring-projects/spring-kafka][spring-kafka]
   - [#5063][spring-kafka-5063] Fix ConsumerAwareRebalanceListener offset example that skipped a record
   - [#5052][spring-kafka-5052] Fix IMPLICIT share listener failing when factory sets explicit ack mode
   - [#5026][spring-kafka-5026] Fix BatchListenerFailedException index after records are filtered
 - [spring-projects/spring-data-redis][spring-data-redis]
   - [#3531][spring-data-redis-3531] Document asynchronous cache writes in reference docs
-- [lablup/mlxcel][mlxcel]
-  - [#3803][mlxcel-3803] Fix A/B script hanging on options without values
-  - [#3802][mlxcel-3802] Fix date gap across month ends in benchmark comparison
 
 ## Framework & Library Implementation Practice
 
@@ -38,28 +38,29 @@
 [![Solved.ac 프로필][solvedac-badge]][solvedac] [![npm][npm-badge]][npm]
 
 <!-- Open Source: apache/kafka -->
-[kafka]: https://github.com/apache/kafka
+
+[kafka]: https://github.com/apache/kafka/pulls?q=is%3Apr+author%3Aalstn113
+[kafka-24679]: https://github.com/apache/kafka/pull/24679
+[kafka-24633]: https://github.com/apache/kafka/pull/24633
 [kafka-24619]: https://github.com/apache/kafka/pull/24619
 [kafka-24617]: https://github.com/apache/kafka/pull/24617
-[jira-21795]: https://issues.apache.org/jira/browse/KAFKA-21795
-[jira-21793]: https://issues.apache.org/jira/browse/KAFKA-21793
+[kafka-24707]: https://github.com/apache/kafka/pull/24707
+[kafka-24632]: https://github.com/apache/kafka/pull/24632
 
 <!-- Open Source: spring-kafka -->
-[spring-kafka]: https://github.com/spring-projects/spring-kafka
+
+[spring-kafka]: https://github.com/spring-projects/spring-kafka/pulls?q=is%3Apr+author%3Aalstn113
 [spring-kafka-5063]: https://github.com/spring-projects/spring-kafka/pull/5063
 [spring-kafka-5052]: https://github.com/spring-projects/spring-kafka/pull/5052
 [spring-kafka-5026]: https://github.com/spring-projects/spring-kafka/pull/5026
 
 <!-- Open Source: spring-data-redis -->
-[spring-data-redis]: https://github.com/spring-projects/spring-data-redis
+
+[spring-data-redis]: https://github.com/spring-projects/spring-data-redis/pulls?q=is%3Apr+author%3Aalstn113
 [spring-data-redis-3531]: https://github.com/spring-projects/spring-data-redis/pull/3531
 
-<!-- Open Source: lablup/mlxcel -->
-[mlxcel]: https://github.com/lablup/mlxcel
-[mlxcel-3803]: https://github.com/lablup/mlxcel/pull/3803
-[mlxcel-3802]: https://github.com/lablup/mlxcel/pull/3802
-
 <!-- Framework & Library Implementation Practice -->
+
 [resilience4j]: https://github.com/alstn113/spring-lab/tree/main/resilience4j-circuitbreaker
 [distributed-lock]: https://github.com/alstn113/spring-lab/tree/main/distributed-lock-impl
 [spring-security]: https://github.com/alstn113/spring-security-impl
@@ -71,6 +72,7 @@
 [react-state]: https://github.com/pknu-wap/wap-state
 
 <!-- Badges -->
+
 [solvedac]: https://solved.ac/profile/alstn113
 [solvedac-badge]: http://mazassumnida.wtf/api/mini/generate_badge?boj=alstn113
 [npm]: https://www.npmjs.com/~alstn113
